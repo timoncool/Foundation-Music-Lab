@@ -1,5 +1,5 @@
 > [!WARNING]
-> **Проект больше не развивается.** Генерация музыки на своём компьютере теперь в **[YuE2 Studio](https://github.com/timoncool/YuE2-Studio)**. Там собраны новейшие ИИ-технологии: полные песни с вокалом из стиля и текста до десяти минут, редактируемая партитура, каверы, караоке по словам, разделение на шесть стемов, MIDI и его редактор, LoRA и их обучение, музыкальные клипы. Бесплатно и локально, на своей видеокарте.
+> **Проект больше не поддерживается.** Для генерации музыки на своём компьютере используйте [Ultimate Music Studio](https://github.com/timoncool/YuE2-Studio).
 
 <div align="center">
 
@@ -116,10 +116,8 @@ Foundation-Music-Lab/
 
 | Проект | Описание |
 |--------|----------|
-| [ACE-Step Studio](https://github.com/timoncool/ACE-Step-Studio) | AI-студия музыки — песни, вокал, каверы, клипы |
-| [VibeVoice ASR](https://github.com/timoncool/VibeVoice_ASR_portable_ru) | Портативное распознавание речи |
-| [LavaSR](https://github.com/timoncool/LavaSR_portable_ru) | Портативное улучшение аудио |
-| [Qwen3-TTS](https://github.com/timoncool/Qwen3-TTS_portable_rus) | Портативный TTS с клонированием голоса |
+| [Ultimate Music Studio](https://github.com/timoncool/YuE2-Studio) | Песни с вокалом, каверы и редактирование партитуры |
+| [Speech Studio](https://github.com/timoncool/speech-studio) | Озвучка, клонирование голоса и распознавание речи |
 | [SuperCaption Qwen3-VL](https://github.com/timoncool/SuperCaption_Qwen3-VL) | Портативное описание изображений |
 | [VideoSOS](https://github.com/timoncool/videosos) | AI-видеопродакшн в браузере |
 
@@ -134,21 +132,13 @@ Foundation-Music-Lab/
 
 Я создаю опенсорс софт и занимаюсь исследованиями в области ИИ. Большая часть всего, что я делаю, находится в открытом доступе. Ваши пожертвования позволяют мне создавать и исследовать больше, не отвлекаясь на поиск еды для продолжения существования =)
 
+> **Проект больше не поддерживается.** [Скачать Ultimate Music Studio →](https://github.com/timoncool/YuE2-Studio/releases/latest)
+
 <!-- donate:start -->
 <p>
-<a href="https://app.lava.top/timoncool"><img src=".github/donate/ru-lava-button-0bfddc4f.svg" alt="Из любой страны, в том числе из Китая. Разовый донат · Ежемесячная поддержка. Visa · Mastercard · Apple Pay · PayPal · JCB · Diners Club · Discover · PIX · SEPA · iDEAL / Wero · Bancontact · MB WAY · «Мир» · СБП" width="450"></a>&nbsp;&nbsp;<a href="https://boosty.to/neuro_art"><img src=".github/donate/ru-boosty-button-48d10290.svg" alt="Из России, Беларуси и СНГ. Ежемесячная подписка. Visa / Mastercard из любой страны (USD, EUR) · карты РФ («Мир») · СБП · SberPay" width="370"></a>
+<a href="https://app.lava.top/products/b2b5622d-76aa-4f3f-a551-863974877dc5/46fa7e6f-7a34-4c7c-b171-fab47d03eae0?currency=USD"><img src="https://raw.githubusercontent.com/timoncool/timoncool/main/.github/donate/ru-lava-button-0bfddc4f.svg" alt="Из любой страны, в том числе из Китая. Разовый донат · Ежемесячная поддержка. Visa · Mastercard · Apple Pay · PayPal · JCB · Diners Club · Discover · PIX · SEPA · iDEAL / Wero · Bancontact · MB WAY · «Мир» · СБП" width="450"></a>&nbsp;&nbsp;<a href="https://boosty.to/neuro_art"><img src="https://raw.githubusercontent.com/timoncool/timoncool/main/.github/donate/ru-boosty-button-48d10290.svg" alt="Из России, Беларуси и СНГ. Ежемесячная подписка. Visa / Mastercard из любой страны (USD, EUR) · карты РФ («Мир») · СБП · SberPay" width="370"></a>
 </p>
 <p>
-<a href="DONATE.ru.md"><b>Все способы поддержки с инструкциями</b></a> · <a href="https://timoncool.github.io/YuE2-Studio/donate.html">на сайте</a>
+<a href="https://github.com/timoncool/timoncool/blob/main/DONATE.ru.md"><b>Все способы поддержки с инструкциями</b></a>
 </p>
 <!-- donate:end -->
-
-## Star History
-
-<a href="https://github.com/timoncool/Foundation-Music-Lab/stargazers">
- <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="docs/stars-dark.svg" />
-   <source media="(prefers-color-scheme: light)" srcset="docs/stars-light.svg" />
-   <img alt="Star History Chart" src="docs/stars-light.svg" />
- </picture>
-</a>
